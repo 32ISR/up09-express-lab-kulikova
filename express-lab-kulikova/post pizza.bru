@@ -1,0 +1,19 @@
+meta {
+  name: post pizza
+  type: http
+  seq: 2
+}
+
+post {
+  url: https://probable-telegram-wv7q4j7jwg99h9pgq-3000.app.github.dev/api/pizzas
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "title": "Пицца с цыпленком",
+    "size": 30,
+    "price": 750
+  }
+}
